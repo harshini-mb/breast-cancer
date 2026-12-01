@@ -1,4 +1,4 @@
-Breast Cancer Detection
+Breast Cancer Detection 
 Live application: https://breast-cancer-predictionn.vercel.app/
 Project overview
 Breast Cancer Detection is an educational machine-learning web application that estimates whether a breast tumour measurement pattern is classified as benign or malignant. The live page describes the project as using six measurements and provides sample benign, malignant, and reset-to-average controls.
